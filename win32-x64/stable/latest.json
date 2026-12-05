@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.343\",\"commit\":\"a1dc7d201f21\",\"publishedAt\":\"2026-12-05T20:06:23.514Z\",\"notes\":\"The app now updates itself. It tells you when a new version is there, downloads only what changed, and restarts when you say so.\",\"size\":443526991,\"files\":2510,\"manifest\":{\"id\":\"2572a552026f7fdb2aeea7c9a20f55b347d73f28907ecfed1c284f2331a4a5dd\",\"size\":535796,\"stored\":154617}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.343\",\"commit\":\"a1dc7d201f21+changes\",\"publishedAt\":\"2026-12-05T20:07:26.919Z\",\"notes\":\"The app now updates itself. It tells you when a new version is there, downloads only what changed, and restarts when you say so.\",\"size\":443526991,\"files\":2510,\"manifest\":{\"id\":\"2572a552026f7fdb2aeea7c9a20f55b347d73f28907ecfed1c284f2331a4a5dd\",\"size\":535796,\"stored\":154617}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "PqyPuy4aLoGQxFxoFm3S4cD5BQ1Dg3IaChzeHz8Pa6ccJYLmKawgs5tEwb7EkgKkhqMW7rtJ/L2ElZMKFJdjDg=="
+      "signature": "VwvY46t6HhZKuBQGwYuilgW6Z+Qux9o7k1eY+6L4AwR3ei4U0FSF5IhUsqjzzNtScKb3OXaQtlGboHOQWUb4Cg=="
     }
   ]
 }
