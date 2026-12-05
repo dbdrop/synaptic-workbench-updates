@@ -1,0 +1,3 @@
+* -text
+objects/** -delta -diff
+manifests/** -delta -diff
