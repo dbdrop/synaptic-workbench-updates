@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.368\",\"commit\":\"c5df423af2b1\",\"publishedAt\":\"2026-12-06T18:22:58.400Z\",\"notes\":\"Each local model is its own Agent with its own settings, and several model servers can be used at once. A new session sets up its first Agent. Agents can set up local models and Agents when you ask. The viewer lists images, documents and changes down its side. In a linked project an Agent can be added on the linked computer.\",\"size\":443601615,\"files\":2510,\"manifest\":{\"id\":\"cf5c03280d47726b53e3b6c03e1ad433698f9170fb667392ba3bc6525a0cf5b5\",\"size\":536003,\"stored\":154712}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.370\",\"commit\":\"fd930a05bd88\",\"publishedAt\":\"2026-12-06T22:09:19.507Z\",\"notes\":\"An Agent you name in a message answers it: start the message with its name or its model's name, or name it anywhere in the message. Agents in a shared session know they are in one conversation with you. Claude can continue on a backup API key when its plan reaches its usage limit; add the key under Claude in Agent Settings.\",\"size\":443608630,\"files\":2510,\"manifest\":{\"id\":\"ceba73bf39d2248f4731d39bf043ef409855f986b344a7ee562ef0c970690d23\",\"size\":535900,\"stored\":154659}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "IjLsYze0YfyFPlKIASPaZKdWQZT7L3Jimtl7dfiQ9q2+v9q4BGQFMkmTw6NVnpUlghOEonGZtpI+VL+UjHxyBg=="
+      "signature": "rq7bdevcQDJZNh9tRIe2xnPmurRlkDD3eEeosAW/fvjU2eIVqklmHRfZjXpY0rDhNHONQzquAjc8xmjo3AwBDg=="
     }
   ]
 }
