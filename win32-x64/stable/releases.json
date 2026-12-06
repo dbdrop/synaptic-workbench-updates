@@ -5,5 +5,12 @@
     "size": 535796,
     "publishedAt": "2026-12-05T20:07:26.919Z",
     "commit": "a1dc7d201f21+changes"
+  },
+  {
+    "version": "0.8.368",
+    "manifest": "cf5c03280d47726b53e3b6c03e1ad433698f9170fb667392ba3bc6525a0cf5b5",
+    "size": 536003,
+    "publishedAt": "2026-12-06T18:22:58.400Z",
+    "commit": "c5df423af2b1"
   }
 ]

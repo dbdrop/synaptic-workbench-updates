@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.343\",\"commit\":\"a1dc7d201f21+changes\",\"publishedAt\":\"2026-12-05T20:07:26.919Z\",\"notes\":\"The app now updates itself. It tells you when a new version is there, downloads only what changed, and restarts when you say so.\",\"size\":443526991,\"files\":2510,\"manifest\":{\"id\":\"2572a552026f7fdb2aeea7c9a20f55b347d73f28907ecfed1c284f2331a4a5dd\",\"size\":535796,\"stored\":154617}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.368\",\"commit\":\"c5df423af2b1\",\"publishedAt\":\"2026-12-06T18:22:58.400Z\",\"notes\":\"Each local model is its own Agent with its own settings, and several model servers can be used at once. A new session sets up its first Agent. Agents can set up local models and Agents when you ask. The viewer lists images, documents and changes down its side. In a linked project an Agent can be added on the linked computer.\",\"size\":443601615,\"files\":2510,\"manifest\":{\"id\":\"cf5c03280d47726b53e3b6c03e1ad433698f9170fb667392ba3bc6525a0cf5b5\",\"size\":536003,\"stored\":154712}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "VwvY46t6HhZKuBQGwYuilgW6Z+Qux9o7k1eY+6L4AwR3ei4U0FSF5IhUsqjzzNtScKb3OXaQtlGboHOQWUb4Cg=="
+      "signature": "IjLsYze0YfyFPlKIASPaZKdWQZT7L3Jimtl7dfiQ9q2+v9q4BGQFMkmTw6NVnpUlghOEonGZtpI+VL+UjHxyBg=="
     }
   ]
 }
