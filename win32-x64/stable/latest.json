@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.370\",\"commit\":\"fd930a05bd88\",\"publishedAt\":\"2026-12-06T22:09:19.507Z\",\"notes\":\"An Agent you name in a message answers it: start the message with its name or its model's name, or name it anywhere in the message. Agents in a shared session know they are in one conversation with you. Claude can continue on a backup API key when its plan reaches its usage limit; add the key under Claude in Agent Settings.\",\"size\":443608630,\"files\":2510,\"manifest\":{\"id\":\"ceba73bf39d2248f4731d39bf043ef409855f986b344a7ee562ef0c970690d23\",\"size\":535900,\"stored\":154659}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.372\",\"commit\":\"6badb6e4a0f9\",\"publishedAt\":\"2026-12-07T01:23:36.966Z\",\"notes\":\"You can dismiss the notice that Claude is on your backup API key; a small pill beside the session title then shows API, or OAuth in green when Claude is back on your plan. A long task no longer stops when its context summary is too large, and container test scripts no longer stop a task in Auto mode on Windows.\",\"size\":443616412,\"files\":2510,\"manifest\":{\"id\":\"5456a16d5556ca5d4d5c5e657c92f4febb23ed90029aa83111d62458af8ce992\",\"size\":536004,\"stored\":154697}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "rq7bdevcQDJZNh9tRIe2xnPmurRlkDD3eEeosAW/fvjU2eIVqklmHRfZjXpY0rDhNHONQzquAjc8xmjo3AwBDg=="
+      "signature": "hSr2H9FgOFUXy/DYu54md+AiMRpzGLxG+b0Lcb+e8ZNvAiOPdM6XKQeWjVMXB2Zot1bzHSBcmuJIDG4RSaYOAg=="
     }
   ]
 }
