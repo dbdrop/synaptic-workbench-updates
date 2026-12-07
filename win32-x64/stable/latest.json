@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.372\",\"commit\":\"6badb6e4a0f9\",\"publishedAt\":\"2026-12-07T01:23:36.966Z\",\"notes\":\"You can dismiss the notice that Claude is on your backup API key; a small pill beside the session title then shows API, or OAuth in green when Claude is back on your plan. A long task no longer stops when its context summary is too large, and container test scripts no longer stop a task in Auto mode on Windows.\",\"size\":443616412,\"files\":2510,\"manifest\":{\"id\":\"5456a16d5556ca5d4d5c5e657c92f4febb23ed90029aa83111d62458af8ce992\",\"size\":536004,\"stored\":154697}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.374\",\"commit\":\"cffa71826644\",\"publishedAt\":\"2026-12-07T03:04:05.814Z\",\"notes\":\"The API / OAuth pill beside the session title is now the size of the title's text, with its letters centred. Send Now sits beside a queued message and is clearly clickable; a message that is already joining the running task no longer shows a greyed-out Send Now.\",\"size\":443616719,\"files\":2510,\"manifest\":{\"id\":\"da017dddd12a597fd5502c4c17074ce90d082f3f07ecb2972fa3da0686a54540\",\"size\":536004,\"stored\":154698}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "hSr2H9FgOFUXy/DYu54md+AiMRpzGLxG+b0Lcb+e8ZNvAiOPdM6XKQeWjVMXB2Zot1bzHSBcmuJIDG4RSaYOAg=="
+      "signature": "H/gJySzlrwK4O8AT76OowOlBaCPLIWT2eXWTLCVUyr1ru4wZOkFsiPd/FtsrUsUp0uRe2fbCvAv0oLo2uWM6AA=="
     }
   ]
 }
