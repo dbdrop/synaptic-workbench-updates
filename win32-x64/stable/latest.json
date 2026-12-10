@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.381\",\"commit\":\"a28a45cf5f0d+changes\",\"publishedAt\":\"2026-12-10T21:47:16.306Z\",\"notes\":\"Agents can write a PDF from plain text into a project. The message box keeps the keyboard after a message is sent. The viewer's list redraws a picture's thumbnail when its file changes. Every plan reaches you for approval before an Agent writes, a stopped sprint is no longer merged into the next plan, and an Agent can finish or clean up a sprint that was stopped.\",\"size\":443624021,\"files\":2510,\"manifest\":{\"id\":\"d0c51ec349e81f8f7c012c6232295360e510ca383cab802bbd3d3b8b268815b7\",\"size\":535901,\"stored\":154660}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.382\",\"commit\":\"92013d2c0bec+changes\",\"publishedAt\":\"2026-12-10T22:22:18.522Z\",\"notes\":\"An Agent on ChatGPT or Claude can save a file you dropped in the chat to the place in the project you name: an exact copy, as a new file, never over an existing one.\",\"size\":443625422,\"files\":2510,\"manifest\":{\"id\":\"c6a2c34b383ef9f0ade48e37c96a3f67930d204bd7afd9ac6d2f194f9cf85670\",\"size\":535901,\"stored\":154655}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "ksVWYi9dz9llWW0UTKfkgfKoyhpV+xwCZRw4Oz5U8VMeLBYzWTmTy6vuur+9Vjz2Ars4Zx1PW0ZvWuQc5F7mDA=="
+      "signature": "+rGc5iKnp6DLUeAcF50jW57u76K/dlOM2q6jN8M8kq4YIZJVitXbUFv9iMuhSzJfcEhszidBVxeDjac8Jc2qAQ=="
     }
   ]
 }
