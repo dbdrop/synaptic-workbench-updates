@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.382\",\"commit\":\"92013d2c0bec+changes\",\"publishedAt\":\"2026-12-10T22:22:18.522Z\",\"notes\":\"An Agent on ChatGPT or Claude can save a file you dropped in the chat to the place in the project you name: an exact copy, as a new file, never over an existing one.\",\"size\":443625422,\"files\":2510,\"manifest\":{\"id\":\"c6a2c34b383ef9f0ade48e37c96a3f67930d204bd7afd9ac6d2f194f9cf85670\",\"size\":535901,\"stored\":154655}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.384\",\"commit\":\"92013d2c0bec+changes\",\"publishedAt\":\"2026-12-10T23:07:11.844Z\",\"notes\":\"An Agent on ChatGPT or Claude can make a formatted PDF in one step: Markdown with tables, lists and pictures from the project, on Letter or A4 pages, printed by the app itself. The chat stays at its end while an Agent works, and the running task shows its latest ten lines.\",\"size\":443634604,\"files\":2510,\"manifest\":{\"id\":\"bde76fca4eacb95f67431b6be08712ab1e44e910ab8609c3ba97206ed774c676\",\"size\":536004,\"stored\":154697}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "+rGc5iKnp6DLUeAcF50jW57u76K/dlOM2q6jN8M8kq4YIZJVitXbUFv9iMuhSzJfcEhszidBVxeDjac8Jc2qAQ=="
+      "signature": "hzGDp+v4WGy5324Dl0S0hcVR70lDZSG4/tSNWEj9UtOCy6MJ4IDsOOVn/kuZREutXdWSeLRhE62p3AH5zCjHAQ=="
     }
   ]
 }
