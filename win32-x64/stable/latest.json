@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.377\",\"commit\":\"a28a45cf5f0d\",\"publishedAt\":\"2026-12-07T15:19:24.165Z\",\"notes\":\"The status bar names the Git branch of the folder in view, or No repository, in place of Encrypted vault; a switch made in a terminal shows at once.\",\"size\":443619546,\"files\":2510,\"manifest\":{\"id\":\"dc60ff9914fb9953dabe0cf4f0992bfb0307634c503dda8cb05cc5ea58d53433\",\"size\":536004,\"stored\":154701}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.381\",\"commit\":\"a28a45cf5f0d+changes\",\"publishedAt\":\"2026-12-10T21:47:16.306Z\",\"notes\":\"Agents can write a PDF from plain text into a project. The message box keeps the keyboard after a message is sent. The viewer's list redraws a picture's thumbnail when its file changes. Every plan reaches you for approval before an Agent writes, a stopped sprint is no longer merged into the next plan, and an Agent can finish or clean up a sprint that was stopped.\",\"size\":443624021,\"files\":2510,\"manifest\":{\"id\":\"d0c51ec349e81f8f7c012c6232295360e510ca383cab802bbd3d3b8b268815b7\",\"size\":535901,\"stored\":154660}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "FyLmPK3NyA6B4O3vWbzlMuULP0Tp3mvAOZYRWVGF4HrWtD8jrnUR14S6flIm2wK5dfG5FQvrx7W6nnkqj3TsBg=="
+      "signature": "ksVWYi9dz9llWW0UTKfkgfKoyhpV+xwCZRw4Oz5U8VMeLBYzWTmTy6vuur+9Vjz2Ars4Zx1PW0ZvWuQc5F7mDA=="
     }
   ]
 }
