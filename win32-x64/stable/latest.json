@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.397\",\"commit\":\"1273648e32c1+changes\",\"publishedAt\":\"2026-12-11T10:02:30.916Z\",\"notes\":\"A photo dropped or attached in the chat is accepted (a 4 MB photo was refused as too large) and kept as its own file; files can be up to 25 MB, and a refusal names the file's size. AGENTS.md and other guidance files can be edited from the Context panel. Info hints are no longer cut off at a panel or dialog edge. The Agent Secrets heading matches the Agents heading.\",\"size\":444417710,\"files\":2510,\"manifest\":{\"id\":\"d052fe47b03907b9a731431d9d1541aa93124b2d529287c36d2b0e75d94bc800\",\"size\":536213,\"stored\":154811}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.398\",\"commit\":\"f35e59db5e94+changes\",\"publishedAt\":\"2026-12-11T16:28:54.237Z\",\"notes\":\"Right click a thumbnail in the viewer's list and choose Remove From List to clear items you no longer need. Nothing is deleted: an image stays in the conversation and on disk, and an item you open again comes back to the list.\",\"size\":444416469,\"files\":2510,\"manifest\":{\"id\":\"413bb779d8b1c33034c1c67e6331c684ac094bfa7abf0446b546215715bb853f\",\"size\":536110,\"stored\":154748}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "a4wlgZRmu4MUpSBDAJZFE7qCZ3JefOVzG1utqn/+/Ke56Jfo9hNARBz0Sk3R7yP8QLjm14+qz+01kkAkoAhpBg=="
+      "signature": "2jL8ZIF9T7Hf4PeeZFm+m+5LG/9MQ78OK9XEtgJ69XUJDSzwLCmdHoisB57acn/M2WYqpJ6JxePiID74eX6BDA=="
     }
   ]
 }
