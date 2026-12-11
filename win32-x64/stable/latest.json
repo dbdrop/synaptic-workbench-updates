@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.389\",\"commit\":\"b2010523a859+changes\",\"publishedAt\":\"2026-12-11T01:15:07.678Z\",\"notes\":\"Select text on a PDF's pages in the viewer: a menu at the pointer offers Copy and Request a Change, which puts the passage into the message box with its file and page.\",\"size\":444380440,\"files\":2510,\"manifest\":{\"id\":\"568a72124e817b325c628a2bc7eaab9ff247b0b05819e0d123f2fba544703e82\",\"size\":536110,\"stored\":154762}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.392\",\"commit\":\"57709a708427+changes\",\"publishedAt\":\"2026-12-11T09:08:46.739Z\",\"notes\":\"Agent Secrets: keep signing keys, API keys and logins on this computer for your Agents to use, each with a Manual or Auto switch; a key in the Agents heading hides and shows them, and Add Agent is a + beside it. The Context panel shows what an Agent is sent first, in order and with sizes, and lets you edit your instructions and reword the app's own. A new standing instruction retires the ones it contradicts.\",\"size\":444412563,\"files\":2510,\"manifest\":{\"id\":\"eab820c4f4eee3143c10fba7bda97c218129063297aa01ce488d738c40ae14ea\",\"size\":536213,\"stored\":154800}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "8y0JZ4ayE31QmU8DwzXVyE83B4gN03YXCh1QuVEq/0pu+lpj4iP+Wb8gFU8fKOCroIR+HOGsZBnwC530mwDiBQ=="
+      "signature": "fLjDI4IwhRkgLsXUU5Dx9pnSvuTNrM5MufGFa6+OnHGoSoRZP7/f1lve0zFedsDULIghFx0w+v9Kk04AyrQQCA=="
     }
   ]
 }
