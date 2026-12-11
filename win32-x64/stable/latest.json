@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.388\",\"commit\":\"b2010523a859+changes\",\"publishedAt\":\"2026-12-11T00:54:11.326Z\",\"notes\":\"A sprint's record is kept when the next one starts: sprint_completed1.md, sprint_completed2.md and so on, listed with the Agent's work files in the Context panel.\",\"size\":444378090,\"files\":2510,\"manifest\":{\"id\":\"261bb4aa32b2bbb9b380c53ab6e1e54b28355300f72e0c0181314bcbae5c09d9\",\"size\":536110,\"stored\":154751}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.389\",\"commit\":\"b2010523a859+changes\",\"publishedAt\":\"2026-12-11T01:15:07.678Z\",\"notes\":\"Select text on a PDF's pages in the viewer: a menu at the pointer offers Copy and Request a Change, which puts the passage into the message box with its file and page.\",\"size\":444380440,\"files\":2510,\"manifest\":{\"id\":\"568a72124e817b325c628a2bc7eaab9ff247b0b05819e0d123f2fba544703e82\",\"size\":536110,\"stored\":154762}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "TP0tngm6mWxyijdAQUIrVATDmEnmwnNGzEQwKPp+T74TwCrtkm77WIoJVNpDNnh/nF7nMJcDSMsD+Gg2v7VLAg=="
+      "signature": "8y0JZ4ayE31QmU8DwzXVyE83B4gN03YXCh1QuVEq/0pu+lpj4iP+Wb8gFU8fKOCroIR+HOGsZBnwC530mwDiBQ=="
     }
   ]
 }
