@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.384\",\"commit\":\"92013d2c0bec+changes\",\"publishedAt\":\"2026-12-10T23:07:11.844Z\",\"notes\":\"An Agent on ChatGPT or Claude can make a formatted PDF in one step: Markdown with tables, lists and pictures from the project, on Letter or A4 pages, printed by the app itself. The chat stays at its end while an Agent works, and the running task shows its latest ten lines.\",\"size\":443634604,\"files\":2510,\"manifest\":{\"id\":\"bde76fca4eacb95f67431b6be08712ab1e44e910ab8609c3ba97206ed774c676\",\"size\":536004,\"stored\":154697}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.386\",\"commit\":\"b895f36a16b5+changes\",\"publishedAt\":\"2026-12-11T00:08:45.460Z\",\"notes\":\"A PDF opens in the viewer with all of its pages. A picture in a PDF the app makes may have spaces in its path. The chat is easier to read: the system's reading font, shorter lines, and messages as rounded cards.\",\"size\":444371703,\"files\":2510,\"manifest\":{\"id\":\"a335f9e95fcb2431d2739bd76c1ecca62744639d5d4097e0bd3648a26fe50fa8\",\"size\":536110,\"stored\":154747}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "hzGDp+v4WGy5324Dl0S0hcVR70lDZSG4/tSNWEj9UtOCy6MJ4IDsOOVn/kuZREutXdWSeLRhE62p3AH5zCjHAQ=="
+      "signature": "koe+MfxfhrgYR3VkEL7wDklQlDk/jr78RRxmmsnEdM4QcmHTupZzCT9r1hbLt/Uc+RsDI40Nx4ZW3u2u6fdyCA=="
     }
   ]
 }
