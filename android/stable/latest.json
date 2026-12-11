@@ -1,0 +1,9 @@
+{
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"android\",\"channel\":\"stable\",\"version\":\"0.8.84\",\"commit\":\"3f52b8910b79+changes\",\"publishedAt\":\"2026-12-11T17:12:32.118Z\",\"notes\":\"First public Android build with its own updater: the app tells you when a new version is there and installs it through Android's own prompt. It is signed with the release key, so a copy of an earlier alpha build has to be uninstalled before this one is installed.\",\"size\":7291565,\"files\":1,\"manifest\":{\"id\":\"d02bf0eeba2facc90e545deced452ccadc103327c6ed9c94cf038279d0941297\",\"size\":1262,\"stored\":646},\"android\":{\"package\":\"com.saffire.metrossh\",\"versionCode\":884,\"versionName\":\"0.8.84-alpha\",\"signer\":\"91676ff80751ef9056f1d6cde005ae8260221b46e89951bcf0cf5857e887f56d\",\"sha256\":\"0ff78a368f60df72b66f120320dc7088c64ce60be3b999a14d3c50b18059caa5\",\"size\":12386639}}",
+  "signatures": [
+    {
+      "key": "ae3bd232cbec05c4",
+      "signature": "rpsCrWrJ/W51NI9SPXvVGTd78ntl5aUq1SDuJl3DIKH8Tt5cgVsa51xfaKvSJb73yixMhNKaDbr0iMShfxhcBQ=="
+    }
+  ]
+}
