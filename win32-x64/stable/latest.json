@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.392\",\"commit\":\"57709a708427+changes\",\"publishedAt\":\"2026-12-11T09:08:46.739Z\",\"notes\":\"Agent Secrets: keep signing keys, API keys and logins on this computer for your Agents to use, each with a Manual or Auto switch; a key in the Agents heading hides and shows them, and Add Agent is a + beside it. The Context panel shows what an Agent is sent first, in order and with sizes, and lets you edit your instructions and reword the app's own. A new standing instruction retires the ones it contradicts.\",\"size\":444412563,\"files\":2510,\"manifest\":{\"id\":\"eab820c4f4eee3143c10fba7bda97c218129063297aa01ce488d738c40ae14ea\",\"size\":536213,\"stored\":154800}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.397\",\"commit\":\"1273648e32c1+changes\",\"publishedAt\":\"2026-12-11T10:02:30.916Z\",\"notes\":\"A photo dropped or attached in the chat is accepted (a 4 MB photo was refused as too large) and kept as its own file; files can be up to 25 MB, and a refusal names the file's size. AGENTS.md and other guidance files can be edited from the Context panel. Info hints are no longer cut off at a panel or dialog edge. The Agent Secrets heading matches the Agents heading.\",\"size\":444417710,\"files\":2510,\"manifest\":{\"id\":\"d052fe47b03907b9a731431d9d1541aa93124b2d529287c36d2b0e75d94bc800\",\"size\":536213,\"stored\":154811}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "fLjDI4IwhRkgLsXUU5Dx9pnSvuTNrM5MufGFa6+OnHGoSoRZP7/f1lve0zFedsDULIghFx0w+v9Kk04AyrQQCA=="
+      "signature": "a4wlgZRmu4MUpSBDAJZFE7qCZ3JefOVzG1utqn/+/Ke56Jfo9hNARBz0Sk3R7yP8QLjm14+qz+01kkAkoAhpBg=="
     }
   ]
 }
