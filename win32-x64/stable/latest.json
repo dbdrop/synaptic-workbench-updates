@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.387\",\"commit\":\"b2010523a859\",\"publishedAt\":\"2026-12-11T00:28:37.893Z\",\"notes\":\"Send Diagnostic, in a session's menu: send the developers a report of a session with a note about what went wrong. You confirm it first, and it is encrypted on your computer so that only the developers can read it.\",\"size\":444377299,\"files\":2510,\"manifest\":{\"id\":\"431f3e178aaef6ce486eb676e64051fa89eb88bb2dbee3a381fcb657a0fba8dd\",\"size\":536110,\"stored\":154763}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.388\",\"commit\":\"b2010523a859+changes\",\"publishedAt\":\"2026-12-11T00:54:11.326Z\",\"notes\":\"A sprint's record is kept when the next one starts: sprint_completed1.md, sprint_completed2.md and so on, listed with the Agent's work files in the Context panel.\",\"size\":444378090,\"files\":2510,\"manifest\":{\"id\":\"261bb4aa32b2bbb9b380c53ab6e1e54b28355300f72e0c0181314bcbae5c09d9\",\"size\":536110,\"stored\":154751}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "yxthoaTx6qrEAlJdZ/psjuNfsDJLoa9Op4kn03oteKPgw5ZNlGlYHF0U275AmPSqoxVOjVo99lIK/WcaEegABQ=="
+      "signature": "TP0tngm6mWxyijdAQUIrVATDmEnmwnNGzEQwKPp+T74TwCrtkm77WIoJVNpDNnh/nF7nMJcDSMsD+Gg2v7VLAg=="
     }
   ]
 }
