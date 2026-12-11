@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.400\",\"commit\":\"3f52b8910b79+changes\",\"publishedAt\":\"2026-12-11T16:59:16.009Z\",\"notes\":\"A message takes ten files where it took four, by drop, Attach or paste. An Agent's sprint.md can no longer be taken off the viewer's list by mistake.\",\"size\":444414874,\"files\":2510,\"manifest\":{\"id\":\"757064beaf616fcfac470cb702a3133e596b9e009af875c550fa6b65fcdca3c8\",\"size\":536214,\"stored\":154815}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.401\",\"commit\":\"9e903145238d\",\"publishedAt\":\"2026-12-11T20:19:59.069Z\",\"notes\":\"An Agent can ask you to allow websites outside its allowed list, for one task or for the session, on one approval card; nothing is added to the list. On ChatGPT the web tools are available from the start of a task, and a site on an Agent's own Allowed Sites no longer asks.\",\"size\":444417998,\"files\":2510,\"manifest\":{\"id\":\"d0671145e716ed5d349bcf221772e3db5863066773aae747ce8b34222bb62219\",\"size\":536214,\"stored\":154799}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "sXka8KZxyJliDnL86Bx1IKK3fhtX71M9ehi5uCZ2DUEsBu7wsWyhi0ThvIjwCms+y85W0Gnez6uR+cP8Eq86CA=="
+      "signature": "TRnSn6WyPMiCIeWAbH+MYs+FbyhUetZtVnYpDoOu/rs7LdeG/Mmj/XMi663qcYv6sv59QEztmztlG85+C/F3BQ=="
     }
   ]
 }
