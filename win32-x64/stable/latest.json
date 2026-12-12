@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.402\",\"commit\":\"3f7f78449d13\",\"publishedAt\":\"2026-12-12T01:27:56.412Z\",\"notes\":\"Answer Format: choose how an Agent's answers are drawn (paragraph indent and spacing, text size, line spacing, line width, alignment and typeface) in Agent Settings, or by asking an Agent on ChatGPT or Claude, for example \\\"indent my paragraphs\\\". How you want answers written from now on is kept as a standing instruction.\",\"size\":444421997,\"files\":2510,\"manifest\":{\"id\":\"bffb65fc9813b3c7f6043c88795510880575a3dc0d01e927058cd924fe33df28\",\"size\":536110,\"stored\":154740}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.405\",\"commit\":\"800e4a865de4+changes\",\"publishedAt\":\"2026-12-12T18:59:10.663Z\",\"notes\":\"Local models: in Add Agent, type the server's IP address or name alone. The app looks for model servers on the usual ports and lists the models of each one it finds; an address with its port, or the whole address, still works. The image server's address is read the same way. Also new since 0.8.402: Fast Mode on GPT-6.3 Astra and GPT-6.2 Astra; an Agent on ChatGPT or Claude can look at a video by its frames, and the viewer plays videos; the Git branch in the status bar lists the branches and switches on a click; Up and Down move inside a message of several rows before they recall sent messages; the Agents and Agent Secrets headings show their counts beside the title.\",\"size\":450416192,\"files\":2510,\"manifest\":{\"id\":\"5293a3c8727460e814e3b241c20637daec5a07dbf4c00512de43bfa102b4aba7\",\"size\":538295,\"stored\":155747}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "pnZd0g8XSLdYkUsonisdi3PEhZg3J4SgwyZtwdrntgsKumCovLPwZN2HRTh4mwm7H2qUAiG569Il8Lr3Qwh6Bg=="
+      "signature": "YkF6zk1UyKjFM8d72/X9IUStAofRRLlK4Rhs8r5zHmb5ABwrqHVPfBxNdGqw2H2qD7+47Vp5m6i/UAnubwMsDg=="
     }
   ]
 }
