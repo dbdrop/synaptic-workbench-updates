@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.401\",\"commit\":\"9e903145238d\",\"publishedAt\":\"2026-12-11T20:19:59.069Z\",\"notes\":\"An Agent can ask you to allow websites outside its allowed list, for one task or for the session, on one approval card; nothing is added to the list. On ChatGPT the web tools are available from the start of a task, and a site on an Agent's own Allowed Sites no longer asks.\",\"size\":444417998,\"files\":2510,\"manifest\":{\"id\":\"d0671145e716ed5d349bcf221772e3db5863066773aae747ce8b34222bb62219\",\"size\":536214,\"stored\":154799}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.402\",\"commit\":\"3f7f78449d13\",\"publishedAt\":\"2026-12-12T01:27:56.412Z\",\"notes\":\"Answer Format: choose how an Agent's answers are drawn (paragraph indent and spacing, text size, line spacing, line width, alignment and typeface) in Agent Settings, or by asking an Agent on ChatGPT or Claude, for example \\\"indent my paragraphs\\\". How you want answers written from now on is kept as a standing instruction.\",\"size\":444421997,\"files\":2510,\"manifest\":{\"id\":\"bffb65fc9813b3c7f6043c88795510880575a3dc0d01e927058cd924fe33df28\",\"size\":536110,\"stored\":154740}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "TRnSn6WyPMiCIeWAbH+MYs+FbyhUetZtVnYpDoOu/rs7LdeG/Mmj/XMi663qcYv6sv59QEztmztlG85+C/F3BQ=="
+      "signature": "pnZd0g8XSLdYkUsonisdi3PEhZg3J4SgwyZtwdrntgsKumCovLPwZN2HRTh4mwm7H2qUAiG569Il8Lr3Qwh6Bg=="
     }
   ]
 }
