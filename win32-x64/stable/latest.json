@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.415\",\"commit\":\"3c918d2bb0bc+changes\",\"publishedAt\":\"2026-12-13T22:22:22.130Z\",\"notes\":\"Navigation panel: a session's mark now shows what its Agent is doing. A green ring turns while it works, a blue question mark shows when it waits for you, and a red exclamation mark shows after a task failed. New session: New session in a project's menu opens the session at once on Add Agent; sessions name themselves, so no name is asked. Git in Auto: a commit, a pull, a push and a stash that remove nothing now run without an approval card or a review. A forced or deleting push, reset, clean, restore, checkout and rebase still ask, and Manual and Semi-auto ask as before.\",\"size\":450449690,\"files\":2510,\"manifest\":{\"id\":\"f7c638c6be7a14c631bbf142cab585517d6ad750115c8aec59d301cab8294164\",\"size\":538295,\"stored\":155748}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.416\",\"commit\":\"3c918d2bb0bc+changes\",\"publishedAt\":\"2026-12-14T05:30:37.440Z\",\"notes\":\"MCP servers: Agents can now use the tools of MCP servers, starting with Blender. Add a server in Agent Settings under MCP Servers (Blender by its command or its address, or any other MCP server), then switch it on for a project in that project's setup. On ChatGPT and Claude the Agent is given the server's tools and its instructions, and sees a screenshot a tool returns. In Auto these tools run without an approval card or a review; Semi-auto asks before a tool that may change things, and Manual asks each time. Models on your own server do not have these tools yet.\",\"size\":450477341,\"files\":2510,\"manifest\":{\"id\":\"ba2f7d91b9b0fa522120a6f9e575ed10417c86b05d3b6e7fe6e269f508c9785f\",\"size\":538296,\"stored\":155747}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "tjj6SxpQnnPj4tRBjZ5eYUxlqFmL82RveKv6Xs6nCgcSxId2TCQJbgBCfU4OS5BynIKaem6s/bqkrpq7HQ51Bg=="
+      "signature": "HdK7Zw0X09Uf4R92Bym+E31BfQpiryq2UaEn1ECcmjwQNVZfxdYt7vcdrltsD9203bJ0kKvlNJjQqNR7FfZICw=="
     }
   ]
 }
