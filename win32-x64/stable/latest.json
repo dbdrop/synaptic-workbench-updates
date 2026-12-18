@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.417\",\"commit\":\"3c918d2bb0bc+changes\",\"publishedAt\":\"2026-12-14T08:04:46.411Z\",\"notes\":\"Git in Auto: asking an Agent to commit and push now runs from start to end without an approval card. The status and diff checks an Agent makes first no longer ask, and a plain push, commit, pull or stash is no longer a reason to ask when it stands beside other commands. A forced or deleting push, reset, clean, restore, checkout and rebase still ask, and Manual and Semi-auto ask as before.\",\"size\":450477143,\"files\":2510,\"manifest\":{\"id\":\"bb50a196fea097c62abf2a0cad95edd41b3e543b5efe17edd8b3a40af6faf504\",\"size\":538296,\"stored\":155741}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.422\",\"commit\":\"f0d489e01877\",\"publishedAt\":\"2026-12-18T03:33:08.194Z\",\"notes\":\"Share a local model with other users: in Agent Settings, open a local model's Edit, turn on Share and name the account emails it is shared with. They add it from Add Agent, Shared Model, and their Agents use it as any local model. Model Sharing in Agent Settings shows who is connected and the requests and tokens each user has used, by model and in total. Its switch, also in the status bar, pauses sharing at once so you have your model server to yourself; other users then see the model as temporarily unavailable. Also new since 0.8.417: a Media API Key on the ChatGPT card lets an Agent watch a video and hear a recording, billed to that key and used for nothing else. The left navigation shows how a turn really ended: a red mark after a failed or blocked task stays until that Agent's next task, and a blue question mark shows when an Agent waits for your answer.\",\"size\":450525295,\"files\":2510,\"manifest\":{\"id\":\"5b479e7fdf741df07d542711560f25aedda2a02d49cb29bcc3dbdc1a2a4470dc\",\"size\":538399,\"stored\":155785}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "qc2mkOXlPqPQbu6k2UIyYRl/99gf4Bth+ua0DB5W2Mvl1aQT5bLbLEGbTRIhVfZEZxV5I7GCC7+d8LD/VGy/Bw=="
+      "signature": "/t+gL9BJpjVTkhRgphVMMIjymcOpT0EcT+qcOLhtnNtEfrAEF50DU5qki8nXz++sywbSRMfJVCx+9+BsHjWtDA=="
     }
   ]
 }
