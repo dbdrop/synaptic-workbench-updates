@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.438\",\"commit\":\"8eafe685b0be+changes\",\"publishedAt\":\"2026-12-21T20:39:36.877Z\",\"notes\":\"Sorting in the left navigation now orders projects too: Last Activity puts the project something happened in last at the top, Title lists projects A-Z, and under both each project's most recently active session is first. Manual keeps your own order, and projects and sessions are moved by hand there. Also new since 0.8.435: an Agent answers a question from what it has read without running a command only to prove it, a history search no longer returns the task's own records, and a message you send while an Agent works is given to it before an approval card comes up.\",\"size\":457403561,\"files\":2659,\"manifest\":{\"id\":\"925d5edcc102c7dfea60b19e24efe7f83ca49b4d89cba1198cf76d9ad9421f60\",\"size\":567203,\"stored\":164386}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.440\",\"commit\":\"8eafe685b0be+changes\",\"publishedAt\":\"2026-12-22T17:55:24.212Z\",\"notes\":\"Spreadsheets read on the dark theme: text a workbook sets in a dark colour (black, navy, dark grey) is now lightened until it can be read, while colours that already read and cells with their own fill stay as the workbook has them. Copying from a terminal whose program has the mouse (tmux, vim, a full-screen program) works: hold Shift and drag to select, and the selection now stays through the right click, so Copy in the menu and Ctrl+C both copy it.\",\"size\":457399970,\"files\":2659,\"manifest\":{\"id\":\"9ca5e90de7ea5300c1c769ff516c777a6cfae51ea614594bf1a8f04954c1332d\",\"size\":567203,\"stored\":164389}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "x+sgmq8x47uiwBC0LHm6Wz/ETJ2YRCGfkiHjy773rwMq0nL4wdScQ6lQ0zOZJ9OLgmY2QcLdoJL1IrzMBCUyCg=="
+      "signature": "4ukN3EQVY167NSrlE3oOpnf6moLwvMm5GxGt0tc8B1ajLfMKYhj1Bid3u+eDFQPoxp+gMPo0XCytPNwHi9WYDw=="
     }
   ]
 }
