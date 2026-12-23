@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.446\",\"commit\":\"8eafe685b0be+changes\",\"publishedAt\":\"2026-12-23T00:03:50.136Z\",\"notes\":\"Fireworks is supported: in Agent Settings choose Add Agent, then Fireworks, enter your API key and pick its models, such as DeepSeek V4.1 Flash. A model server that wants an API key can now be given one; the key is kept on this computer only. Agents on Fireworks and on your own model servers now finish a task with a full, formatted answer, where a short checklist note was shown before. Every Agent is told to answer in plain words: what it found, what it will do about it and what you should weigh, with the technical detail when you ask for it. Fireworks models work in a context sized for them and keep it small as they build. A file edit that is refused now says where its text matched.\",\"size\":457409825,\"files\":2659,\"manifest\":{\"id\":\"2916a13f652af85fa0c87375f21296c72c0d67c5c51b4a2a765294593863231f\",\"size\":567203,\"stored\":164378}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.449\",\"commit\":\"3b7f7055c14d+changes\",\"publishedAt\":\"2026-12-23T18:51:41.461Z\",\"notes\":\"Answers are no longer cut short: a long answer from an Agent used to stop at about 1,200 characters with an ellipsis and now arrives whole. Web lookups no longer run out of sources after a few searches: the limit is higher, links on a page count only once they are read, and a search that reaches the limit keeps the results that fit. A web lookup that keeps failing no longer ends the task: the Agent carries on another way and says what it could not look up.\",\"size\":457412902,\"files\":2659,\"manifest\":{\"id\":\"604411974a1c48a5ac3a68e0d15db49a549914af9224add383323b2d520a14e0\",\"size\":567203,\"stored\":164391}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "XZAgVODNRUkXjD/8A6nmVKG63fuAMmkSjtu/FP8QBxO5Gc3dCXBGE0ZR30m/dbmL+71NqbXHNcQ0V7V7u5zNDQ=="
+      "signature": "13rhb9mD3PQmTs8jniWFo2U83L7EUq23uDGAheVVilj2G8qaALAVYy7ikKCtnLFcUAug5zLn0MwQqyX/qtVODw=="
     }
   ]
 }
