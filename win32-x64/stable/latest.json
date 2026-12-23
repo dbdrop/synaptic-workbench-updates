@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.440\",\"commit\":\"8eafe685b0be+changes\",\"publishedAt\":\"2026-12-22T17:55:24.212Z\",\"notes\":\"Spreadsheets read on the dark theme: text a workbook sets in a dark colour (black, navy, dark grey) is now lightened until it can be read, while colours that already read and cells with their own fill stay as the workbook has them. Copying from a terminal whose program has the mouse (tmux, vim, a full-screen program) works: hold Shift and drag to select, and the selection now stays through the right click, so Copy in the menu and Ctrl+C both copy it.\",\"size\":457399970,\"files\":2659,\"manifest\":{\"id\":\"9ca5e90de7ea5300c1c769ff516c777a6cfae51ea614594bf1a8f04954c1332d\",\"size\":567203,\"stored\":164389}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.446\",\"commit\":\"8eafe685b0be+changes\",\"publishedAt\":\"2026-12-23T00:03:50.136Z\",\"notes\":\"Fireworks is supported: in Agent Settings choose Add Agent, then Fireworks, enter your API key and pick its models, such as DeepSeek V4.1 Flash. A model server that wants an API key can now be given one; the key is kept on this computer only. Agents on Fireworks and on your own model servers now finish a task with a full, formatted answer, where a short checklist note was shown before. Every Agent is told to answer in plain words: what it found, what it will do about it and what you should weigh, with the technical detail when you ask for it. Fireworks models work in a context sized for them and keep it small as they build. A file edit that is refused now says where its text matched.\",\"size\":457409825,\"files\":2659,\"manifest\":{\"id\":\"2916a13f652af85fa0c87375f21296c72c0d67c5c51b4a2a765294593863231f\",\"size\":567203,\"stored\":164378}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "4ukN3EQVY167NSrlE3oOpnf6moLwvMm5GxGt0tc8B1ajLfMKYhj1Bid3u+eDFQPoxp+gMPo0XCytPNwHi9WYDw=="
+      "signature": "XZAgVODNRUkXjD/8A6nmVKG63fuAMmkSjtu/FP8QBxO5Gc3dCXBGE0ZR30m/dbmL+71NqbXHNcQ0V7V7u5zNDQ=="
     }
   ]
 }
