@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.450\",\"commit\":\"3b7f7055c14d+changes\",\"publishedAt\":\"2026-12-24T01:44:14.891Z\",\"notes\":\"An Agent on your own model server or on a model service such as Fireworks that thinks for step after step without writing, planning or telling you anything is now told to act on what it has decided or to ask you its one question. You see a line in the task when that happens, and nothing is stopped or paused for it.\",\"size\":457416291,\"files\":2659,\"manifest\":{\"id\":\"c0576307a59d3e1d4ccc5ceb980c6a95f64218d661d318f8aa89d5dbd5cc2497\",\"size\":567203,\"stored\":164364}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.451\",\"commit\":\"3b7f7055c14d+changes\",\"publishedAt\":\"2026-12-24T06:08:13.161Z\",\"notes\":\"An Agent now keeps what you told it when a long conversation is cut or summarized: your messages and its answers stay in front of it word for word, starting with the message the conversation began with, so it no longer asks for what you already said. Searching the conversation history lists your original messages ahead of later summaries, and code search accepts a single file.\",\"size\":457420172,\"files\":2659,\"manifest\":{\"id\":\"56627f9ff4ff2a4c301631e722e1df20760efed7ade3894dacfd4e8a84065e57\",\"size\":567203,\"stored\":164380}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "90HvzORJU+zyDrVjpGuFoql3Jf4dBIuC6cWBpH/wTssHX7eZeaEBz7+WKb4g/PpZ2FCKAHgr9nEWUZ8sXDB1Ag=="
+      "signature": "Go+pbx+SqmAdd6hB39i6ew52rdSP1qJQg75JQ/rBGhw1x0mJvRZW+iaHRdPeGcV3l4i2kmo9yi6gfY6ySCVkCg=="
     }
   ]
 }
