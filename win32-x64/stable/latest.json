@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.451\",\"commit\":\"3b7f7055c14d+changes\",\"publishedAt\":\"2026-12-24T06:08:13.161Z\",\"notes\":\"An Agent now keeps what you told it when a long conversation is cut or summarized: your messages and its answers stay in front of it word for word, starting with the message the conversation began with, so it no longer asks for what you already said. Searching the conversation history lists your original messages ahead of later summaries, and code search accepts a single file.\",\"size\":457420172,\"files\":2659,\"manifest\":{\"id\":\"56627f9ff4ff2a4c301631e722e1df20760efed7ade3894dacfd4e8a84065e57\",\"size\":567203,\"stored\":164380}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.453\",\"commit\":\"7cba7e2be639+changes\",\"publishedAt\":\"2026-12-25T20:53:54.384Z\",\"notes\":\"The viewer now opens STL 3D models. Open one from Files with View, or have an Agent show it. Drag to turn the model in any direction, hold Ctrl and drag to roll it, use the wheel to zoom at the pointer, and drag with the right button or Shift to move it. Model View has Isometric, Front, Back, Left, Right, Top and Bottom, with Zoom In, Zoom Out and Fit Model beside it. The model's size and triangle count stand under it, it is drawn again when a script writes its file again, and each model keeps the view you left it in.\",\"size\":457433655,\"files\":2659,\"manifest\":{\"id\":\"9f495009899f325968980a362a3d9a7fa0b5c2460346da32911f51517e67fbbd\",\"size\":567203,\"stored\":164391}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "Go+pbx+SqmAdd6hB39i6ew52rdSP1qJQg75JQ/rBGhw1x0mJvRZW+iaHRdPeGcV3l4i2kmo9yi6gfY6ySCVkCg=="
+      "signature": "KBxSGv+EUXpJ7kPO3vYkSvTXnHgqiGbSxT4PKInhJH5qzQCwdU0Oj5EzaWEpNalHm/Vk9lgU96KOppc4E0CeBg=="
     }
   ]
 }
