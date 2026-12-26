@@ -1,0 +1,9 @@
+{
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.459\",\"commit\":\"\",\"publishedAt\":\"2026-12-26T18:20:51.693Z\",\"notes\":\"The first Linux release. On Omarchy, Agents can use the system’s own skills.\",\"size\":429108544,\"files\":5276,\"manifest\":{\"id\":\"a6299460383070af5a74b0177342d1c0d54207d3eb3e79a99a5e8a24f6f31d3e\",\"size\":1093217,\"stored\":179596}}",
+  "signatures": [
+    {
+      "key": "1d360e5f3b5e8f4d",
+      "signature": "ZILZo08mtcceG8WfBlk0B7z5R1KiAtBpxk/nrN8pveNwX4KvqpTCrHbFztIldNa2O7ru6vhWZPDK2kSFIik3AA=="
+    }
+  ]
+}
