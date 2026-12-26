@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.453\",\"commit\":\"7cba7e2be639+changes\",\"publishedAt\":\"2026-12-25T20:53:54.384Z\",\"notes\":\"The viewer now opens STL 3D models. Open one from Files with View, or have an Agent show it. Drag to turn the model in any direction, hold Ctrl and drag to roll it, use the wheel to zoom at the pointer, and drag with the right button or Shift to move it. Model View has Isometric, Front, Back, Left, Right, Top and Bottom, with Zoom In, Zoom Out and Fit Model beside it. The model's size and triangle count stand under it, it is drawn again when a script writes its file again, and each model keeps the view you left it in.\",\"size\":457433655,\"files\":2659,\"manifest\":{\"id\":\"9f495009899f325968980a362a3d9a7fa0b5c2460346da32911f51517e67fbbd\",\"size\":567203,\"stored\":164391}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.457\",\"commit\":\"809e22a825d4+changes\",\"publishedAt\":\"2026-12-26T08:21:29.381Z\",\"notes\":\"Krea 2 as a third image model on your ComfyUI server. A message to an image model now continues the last image, with a New Image button to start fresh. STEP files open in the 3D viewer, and models of any size. A model an Agent's work writes opens in the viewer by itself.\",\"size\":460337640,\"files\":2671,\"manifest\":{\"id\":\"ecdf2b0158213fde5501ef3c1fd6fd8860a5345d3818c680aa9afddbbcaed3b2\",\"size\":569778,\"stored\":165199}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "KBxSGv+EUXpJ7kPO3vYkSvTXnHgqiGbSxT4PKInhJH5qzQCwdU0Oj5EzaWEpNalHm/Vk9lgU96KOppc4E0CeBg=="
+      "signature": "9kEko9D650z3VNOD1kh2z4mEaQGz9Q0BU+6CfFqJllOFysjxiSAvhIE8FAIZ4Cpo1MnkwP5A/UUucVF0mKQCAg=="
     }
   ]
 }
