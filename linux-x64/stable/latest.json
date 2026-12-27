@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.468\",\"commit\":\"\",\"publishedAt\":\"2026-12-27T23:11:47.087Z\",\"notes\":\"Notifications stay in the bottom right corner on every workspace.\",\"size\":429138054,\"files\":5276,\"manifest\":{\"id\":\"0a2e1e9d474422007f652fbe6036be43dccefa885b99acda023461b1f74545fc\",\"size\":1093217,\"stored\":179596}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.469\",\"commit\":\"\",\"publishedAt\":\"2026-12-27T23:46:33.198Z\",\"notes\":\"Your ChatGPT plan's usage now shows beside the session title and on the ChatGPT card, the way Claude's does. If this computer has no Codex sign-in for the same account, choose Sign In for Plan Usage in the ChatGPT card's menu.\",\"size\":429142883,\"files\":5276,\"manifest\":{\"id\":\"7772503d39e5064e29b7c6fa6734b09f7f53f6ecbd2432ab716731577831adeb\",\"size\":1093217,\"stored\":179597}}",
   "signatures": [
     {
       "key": "1d360e5f3b5e8f4d",
-      "signature": "RBxawbY0AAzEnFRl1BrjYguA0PcnY2Cat/65/RAovmY3lm+AmerXd1XMiBuzXCDfcEyU3sbjQoFPXdnpWwwCDA=="
+      "signature": "FamVrKLrrXSaACZ9zVAQ9rMgEwX/pc8XoD53OfHpeb9J5STK+c22Y6+TCO4csRNBDBHx9M4TUXMWO2etANHhAg=="
     }
   ]
 }
