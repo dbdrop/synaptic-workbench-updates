@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"android\",\"channel\":\"stable\",\"version\":\"0.8.91\",\"commit\":\"333230f2fb8a+changes\",\"publishedAt\":\"2026-12-27T21:34:15.764Z\",\"notes\":\"The keyboard no longer opens after you answer a prompt, unless you were typing: then it comes back with your text as you left it. Drag the edge of a message to make it wider or narrower. Search all sessions of a project, sort projects and sessions by title or last activity, drag sessions into your own order, and collapse the steps of a running task.\",\"size\":7333213,\"files\":1,\"manifest\":{\"id\":\"4241ed4155a5fefa42a0e9b33395bc463a0e73bdac8552660554b1fa04e8f909\",\"size\":1262,\"stored\":651},\"android\":{\"package\":\"com.saffire.metrossh\",\"versionCode\":891,\"versionName\":\"0.8.91-alpha\",\"signer\":\"91676ff80751ef9056f1d6cde005ae8260221b46e89951bcf0cf5857e887f56d\",\"sha256\":\"6a714712e5e919ba36ad318ce3b5e0286c4a8012a1396c15180cd3df9e682af1\",\"size\":12453687}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"android\",\"channel\":\"stable\",\"version\":\"0.8.92\",\"commit\":\"d65dad3d9531\",\"publishedAt\":\"2026-12-27T22:33:43.282Z\",\"notes\":\"Drag the edge of a message to make every message on that side wider or narrower, short ones too.\",\"size\":7332928,\"files\":1,\"manifest\":{\"id\":\"910f4b4a8bb9f7300e8f8b4b95de95111ce1cb7657cbe05265191233e6b3fb02\",\"size\":1262,\"stored\":651},\"android\":{\"package\":\"com.saffire.metrossh\",\"versionCode\":892,\"versionName\":\"0.8.92-alpha\",\"signer\":\"91676ff80751ef9056f1d6cde005ae8260221b46e89951bcf0cf5857e887f56d\",\"sha256\":\"c5a4f0dd86c47fffb282fc4b88133ca0a9c5699b41ab5640636b9d49951bdc47\",\"size\":12453247}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "W6E6OuDlewAOdFacNfzExMaS9ICt6tZY7suuzvpGvjn4hHBlyl19+LnH4HFNNPmCQk3EEoYH4EZq6SI1jZj5Ag=="
+      "signature": "c6A6s5DK+dEmkfvI2q79mmXH4SsFf8y/jiQ0ykeYmyR8cAusj8ppGQZT95Eqi0AIyGLVQfhZ8RLOw5ZtUIP1Cg=="
     }
   ]
 }
