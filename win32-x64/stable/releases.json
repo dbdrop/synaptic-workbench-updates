@@ -264,5 +264,12 @@
     "size": 569778,
     "publishedAt": "2026-12-26T08:21:29.381Z",
     "commit": "809e22a825d4+changes"
+  },
+  {
+    "version": "0.8.465",
+    "manifest": "14a892f9a5183e0ca0d4db4376a6c308d765569d0965c9d31ae8e006bd11fe99",
+    "size": 569778,
+    "publishedAt": "2026-12-27T21:34:06.209Z",
+    "commit": "333230f2fb8a+changes"
   }
 ]

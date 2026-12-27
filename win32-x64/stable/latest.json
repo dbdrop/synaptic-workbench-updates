@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.457\",\"commit\":\"809e22a825d4+changes\",\"publishedAt\":\"2026-12-26T08:21:29.381Z\",\"notes\":\"Krea 2 as a third image model on your ComfyUI server. A message to an image model now continues the last image, with a New Image button to start fresh. STEP files open in the 3D viewer, and models of any size. A model an Agent's work writes opens in the viewer by itself.\",\"size\":460337640,\"files\":2671,\"manifest\":{\"id\":\"ecdf2b0158213fde5501ef3c1fd6fd8860a5345d3818c680aa9afddbbcaed3b2\",\"size\":569778,\"stored\":165199}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.465\",\"commit\":\"333230f2fb8a+changes\",\"publishedAt\":\"2026-12-27T21:34:06.209Z\",\"notes\":\"Drag the edge of a message to make it wider or narrower, right across the conversation. Approvals and Agent progress show at once, however many sessions are open. Sessions you have finished and read close after three hours, and one click opens them again. In Auto, Agents carry a job through and ask only about real dangers or what you said you approve yourself. Long tasks no longer stop with work left.\",\"size\":460365329,\"files\":2671,\"manifest\":{\"id\":\"14a892f9a5183e0ca0d4db4376a6c308d765569d0965c9d31ae8e006bd11fe99\",\"size\":569778,\"stored\":165203}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "9kEko9D650z3VNOD1kh2z4mEaQGz9Q0BU+6CfFqJllOFysjxiSAvhIE8FAIZ4Cpo1MnkwP5A/UUucVF0mKQCAg=="
+      "signature": "m9DHoUGoEsfx6j0BcnmkQHfLzuVRbZw7U1hS0c86IFBXXAiIcJj/RSfXA7A3HFIVJflWCoXcbFDbCTauDQ58BQ=="
     }
   ]
 }
