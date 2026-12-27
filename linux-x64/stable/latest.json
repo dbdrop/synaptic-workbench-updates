@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.464\",\"commit\":\"\",\"publishedAt\":\"2026-12-27T18:30:33.187Z\",\"notes\":\"Approvals and Agent progress show at once, however many sessions are open. Sessions you have finished and read close after three hours, and one click opens them again. In Auto, Agents carry a job through and ask only about real dangers or what you said you approve yourself. Long tasks no longer stop with work left.\",\"size\":429131650,\"files\":5276,\"manifest\":{\"id\":\"417eafa02ad3e4df5195376436198f34ac354e3b2b1a494b80a11380f98b9808\",\"size\":1093217,\"stored\":179596}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.467\",\"commit\":\"\",\"publishedAt\":\"2026-12-27T22:21:15.306Z\",\"notes\":\"Workbench always shows its window when it starts on Linux. Drag the edge of a message to resize every message on that side.\",\"size\":429134397,\"files\":5276,\"manifest\":{\"id\":\"8c4ca5cf76cf489551ddfc0f540e47aff489e1d7a2155c9498e4149bc43b103a\",\"size\":1093217,\"stored\":179603}}",
   "signatures": [
     {
       "key": "1d360e5f3b5e8f4d",
-      "signature": "inHDo7//LvJFcPOJ6wKX93pR434UIUqnzcUtUdw+ZvIzdtinvTD7daQySTo2PIexZhjyCvEg7SXVoUo/u2J7Cg=="
+      "signature": "gKqEZK81E8qdep6hWreogwfVG8kOW9r4hXXzdVnj6rw4H68qWEOC48Q/XM+Yb3S/0A3AIRrQk3AXhmWJbrG+Ag=="
     }
   ]
 }
