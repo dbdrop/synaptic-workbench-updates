@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.467\",\"commit\":\"\",\"publishedAt\":\"2026-12-27T22:21:15.306Z\",\"notes\":\"Workbench always shows its window when it starts on Linux. Drag the edge of a message to resize every message on that side.\",\"size\":429134397,\"files\":5276,\"manifest\":{\"id\":\"8c4ca5cf76cf489551ddfc0f540e47aff489e1d7a2155c9498e4149bc43b103a\",\"size\":1093217,\"stored\":179603}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.468\",\"commit\":\"\",\"publishedAt\":\"2026-12-27T23:11:47.087Z\",\"notes\":\"Notifications stay in the bottom right corner on every workspace.\",\"size\":429138054,\"files\":5276,\"manifest\":{\"id\":\"0a2e1e9d474422007f652fbe6036be43dccefa885b99acda023461b1f74545fc\",\"size\":1093217,\"stored\":179596}}",
   "signatures": [
     {
       "key": "1d360e5f3b5e8f4d",
-      "signature": "gKqEZK81E8qdep6hWreogwfVG8kOW9r4hXXzdVnj6rw4H68qWEOC48Q/XM+Yb3S/0A3AIRrQk3AXhmWJbrG+Ag=="
+      "signature": "RBxawbY0AAzEnFRl1BrjYguA0PcnY2Cat/65/RAovmY3lm+AmerXd1XMiBuzXCDfcEyU3sbjQoFPXdnpWwwCDA=="
     }
   ]
 }
