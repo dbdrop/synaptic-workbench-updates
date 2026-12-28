@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.469\",\"commit\":\"\",\"publishedAt\":\"2026-12-27T23:46:33.198Z\",\"notes\":\"Your ChatGPT plan's usage now shows beside the session title and on the ChatGPT card, the way Claude's does. If this computer has no Codex sign-in for the same account, choose Sign In for Plan Usage in the ChatGPT card's menu.\",\"size\":429142883,\"files\":5276,\"manifest\":{\"id\":\"7772503d39e5064e29b7c6fa6734b09f7f53f6ecbd2432ab716731577831adeb\",\"size\":1093217,\"stored\":179597}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.470\",\"commit\":\"\",\"publishedAt\":\"2026-12-28T00:50:20.308Z\",\"notes\":\"The app opens as it was closed: tiled, floating, maximized or full screen, on its workspace, and a session that was in a window of its own is in it again.\",\"size\":429149728,\"files\":5276,\"manifest\":{\"id\":\"4aaec6a24daedb3abee22b7ca5bb89ab97592e3a444663ab361fca6586d61bad\",\"size\":1093321,\"stored\":179650}}",
   "signatures": [
     {
       "key": "1d360e5f3b5e8f4d",
-      "signature": "FamVrKLrrXSaACZ9zVAQ9rMgEwX/pc8XoD53OfHpeb9J5STK+c22Y6+TCO4csRNBDBHx9M4TUXMWO2etANHhAg=="
+      "signature": "Xog+POZAIHadhcC4JHv/fvgweKv5NxJCvXhHtwKjTyAgg5OS3WLr1JiDfR2wvQ5ghPhb0iCJfjwDH5/UanMZBg=="
     }
   ]
 }
