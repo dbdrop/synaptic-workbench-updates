@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.469\",\"commit\":\"6f0c01f9bf16+changes\",\"publishedAt\":\"2026-12-27T23:40:06.804Z\",\"notes\":\"Your ChatGPT plan's usage now shows beside the session title and on the ChatGPT card, the way Claude's does: how much of the week is used and when it resets. It is read with a Codex sign-in for the same ChatGPT account. Where this computer has none, choose Sign In for Plan Usage in the ChatGPT card's menu.\",\"size\":460376373,\"files\":2671,\"manifest\":{\"id\":\"6ac66d675628b6804dd273677be37f628b429460a5e3f022c9e8915266b7fe1d\",\"size\":569778,\"stored\":165213}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.470\",\"commit\":\"446f3e769e5d+changes\",\"publishedAt\":\"2026-12-28T00:46:38.251Z\",\"notes\":\"The app opens as it was closed: maximized, full screen or snapped to a part of the screen, and a session that was in a window of its own is in it again, where it was.\",\"size\":460382402,\"files\":2671,\"manifest\":{\"id\":\"a6df6c6772c38eaffd3b6997a295853c065d07524185241eae05b2d08a262f84\",\"size\":569882,\"stored\":165253}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "r9nJCEXPP4RL6zUOlZhz9R3rIyenL7hUMu9IVcqbamMuu3kiDJQ04thP2FlR7xvs/SIVx+H41z5s6Fm2WJ2lDA=="
+      "signature": "yS81IVvw9CuVrOKfvhTW3SyrJwFOtAOZFHBq3GK11Pji5wXm0bRJ7xlg87O97NrtV4sxoUwvk1ogcvBm+3etCw=="
     }
   ]
 }
