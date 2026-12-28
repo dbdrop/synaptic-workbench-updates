@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.471\",\"commit\":\"\",\"publishedAt\":\"2026-12-28T01:29:38.969Z\",\"notes\":\"Agent Secrets and Try Plan Now work in a session's own window.\",\"size\":429150400,\"files\":5276,\"manifest\":{\"id\":\"10888867062ddfe513f135351646507f4c56e2b98df9acd4e11f03f4a9498280\",\"size\":1093321,\"stored\":179647}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.472\",\"commit\":\"\",\"publishedAt\":\"2026-12-28T04:06:10.066Z\",\"notes\":\"New sessions start in Auto, then in the mode you last chose.\",\"size\":429152045,\"files\":5276,\"manifest\":{\"id\":\"8df5ff8ea5ac2ca7735d92d129df39442e878ab91b4f7b89d6d7e39d40000aa1\",\"size\":1093321,\"stored\":179643}}",
   "signatures": [
     {
       "key": "1d360e5f3b5e8f4d",
-      "signature": "yL7C9y5Fd31+xvhP50oS2T7WCRTWBkrOOwvq3RMB2B6+Qod2qi44rlQjN48wAhTWf3cSCfqaj4PHadJaEntrDA=="
+      "signature": "h/JWunDS6W1PGWeWn5k8fG4oheSsbAolXibZsQZE3neabXSqlGVvxi39tw+ID8xB/hmgazpC9g6rWpUPMwQbDA=="
     }
   ]
 }
