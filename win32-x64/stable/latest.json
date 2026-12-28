@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.470\",\"commit\":\"446f3e769e5d+changes\",\"publishedAt\":\"2026-12-28T00:46:38.251Z\",\"notes\":\"The app opens as it was closed: maximized, full screen or snapped to a part of the screen, and a session that was in a window of its own is in it again, where it was.\",\"size\":460382402,\"files\":2671,\"manifest\":{\"id\":\"a6df6c6772c38eaffd3b6997a295853c065d07524185241eae05b2d08a262f84\",\"size\":569882,\"stored\":165253}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.471\",\"commit\":\"9067cae7347b\",\"publishedAt\":\"2026-12-28T01:03:33.333Z\",\"notes\":\"Agent Secrets and Try Plan Now work in a session's own window.\",\"size\":460382872,\"files\":2671,\"manifest\":{\"id\":\"eac024edb2470168fe254ccd69d2055c8556db0b0d25687d6cdff1fdf59b16dc\",\"size\":569882,\"stored\":165251}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "yS81IVvw9CuVrOKfvhTW3SyrJwFOtAOZFHBq3GK11Pji5wXm0bRJ7xlg87O97NrtV4sxoUwvk1ogcvBm+3etCw=="
+      "signature": "hPLYv0c13hTHZpUG69cGmuK1+hEXd7vy5E9SWgYsEcf+XSKTU3SmboQwLg2e6BEgAvbQ57zpAmkJerubixSvCA=="
     }
   ]
 }
