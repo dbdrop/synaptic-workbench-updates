@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.472\",\"commit\":\"\",\"publishedAt\":\"2026-12-28T04:06:10.066Z\",\"notes\":\"New sessions start in Auto, then in the mode you last chose.\",\"size\":429152045,\"files\":5276,\"manifest\":{\"id\":\"8df5ff8ea5ac2ca7735d92d129df39442e878ab91b4f7b89d6d7e39d40000aa1\",\"size\":1093321,\"stored\":179643}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.473\",\"commit\":\"\",\"publishedAt\":\"2026-12-28T04:12:41.774Z\",\"notes\":\"A new project opens straight on its first session, with Add Agent.\",\"size\":429149871,\"files\":5276,\"manifest\":{\"id\":\"306d5649fb0121baff8bd509e50dd2c6b6e07bd2d0e13dd561b4764bfb5fa17a\",\"size\":1093217,\"stored\":179592}}",
   "signatures": [
     {
       "key": "1d360e5f3b5e8f4d",
-      "signature": "h/JWunDS6W1PGWeWn5k8fG4oheSsbAolXibZsQZE3neabXSqlGVvxi39tw+ID8xB/hmgazpC9g6rWpUPMwQbDA=="
+      "signature": "MTOghfHAifbbvPQZZLJqxntx8q5MLifG0+BsKZbzmURSCTXGfK4QEylOJJPUdSPkRrazaRKWMIkTW/Kvs/PaCQ=="
     }
   ]
 }
