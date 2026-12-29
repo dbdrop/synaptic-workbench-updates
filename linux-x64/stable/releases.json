@@ -61,5 +61,12 @@
     "size": 1093217,
     "publishedAt": "2026-12-28T04:12:41.774Z",
     "commit": ""
+  },
+  {
+    "version": "0.8.476",
+    "manifest": "6702cf75cd314c535407609184d1e8d24c7b2a99b5efc13a8ae38c1b17fd16e7",
+    "size": 1093218,
+    "publishedAt": "2026-12-29T19:00:30.538Z",
+    "commit": ""
   }
 ]
