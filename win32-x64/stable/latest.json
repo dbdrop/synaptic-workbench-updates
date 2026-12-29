@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.473\",\"commit\":\"e03f8eb35a4f\",\"publishedAt\":\"2026-12-28T04:10:17.225Z\",\"notes\":\"A new project opens straight on its first session, with Add Agent.\",\"size\":460382497,\"files\":2671,\"manifest\":{\"id\":\"73d72d14504ea2afa346e3b73107d080d95ea3dd549353194a637198d1c64bbc\",\"size\":569778,\"stored\":165200}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.476\",\"commit\":\"3e247713dfad\",\"publishedAt\":\"2026-12-29T18:55:48.316Z\",\"notes\":\"Edit documents and Word files right in the viewer: click and type, then Submit. Select text and right-click to comment. An Agent's changes are highlighted. Agents read, change and create Word documents, and every model reads attached Word, Excel and PowerPoint files.\",\"size\":460474459,\"files\":2671,\"manifest\":{\"id\":\"2a564972480fa7d33ce68de31417fa0a83fcb00ba4c14d1fc367d7f5f799f608\",\"size\":569779,\"stored\":165205}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "zk4wq2v/L2BBxeC3SHSCmdjYEsBs7nZgNtJioEkJWu0hMDXJDPzVREVvG/iB0zu4czvGeArfVDSCG4OxRA6jDA=="
+      "signature": "bQjWBlJ3/e8jh1cZNpiDQXIqod8u8ug4+sCe3QBFqmR0sF6MTg9fI5/yGgwF01yNkeUBbCOkU0k94WgFNXsJDg=="
     }
   ]
 }
