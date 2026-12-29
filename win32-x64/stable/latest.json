@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.477\",\"commit\":\"7a8678fb30c3\",\"publishedAt\":\"2026-12-29T21:24:34.189Z\",\"notes\":\"Agents can now work in your own Chrome windows: list and read your tabs, open pages, click and fill in forms, on the sites you are signed in to. Set it up once in Agent Settings, Chrome. Chrome shows a bar while an Agent works there, and Cancel on it stops the task. Agents never type passwords or card numbers.\",\"size\":460550594,\"files\":2671,\"manifest\":{\"id\":\"9985049cea000d9b4ea5d7e2cddcccf128e172c37fe1ae413fdc124bee444f1b\",\"size\":569779,\"stored\":165218}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.479\",\"commit\":\"db3026abe087\",\"publishedAt\":\"2026-12-29T22:23:03.415Z\",\"notes\":\"A click on a Word, Excel, PowerPoint or PDF link in an Agent's answer opens the document in its own program. Right-click any file link to choose between the Workbench and the file's own program. And when you ask \\\"can you…\\\", the Agent does the work instead of only answering.\",\"size\":460554636,\"files\":2671,\"manifest\":{\"id\":\"ad1d40299abd16777c32dbc9999888be098cf829beaf485d5b8f171179311b7c\",\"size\":569779,\"stored\":165205}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "S5ozzZISHWBexEGPx3x1fUVGrc8y3n+mU553tbZOIyL2dtoZAdp1KgYXGJfx5KhHt/JPtk88JhbUGoiTeHK/Bg=="
+      "signature": "YXsXcVv5jasQtmII+Rto3LL44SHAsF/yfEeiGGkGP9KT0UvUazqjnxfRpdbokmZGAqLkhcZnbFILWp+TkXMJCw=="
     }
   ]
 }
