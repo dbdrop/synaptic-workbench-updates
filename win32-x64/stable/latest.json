@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.476\",\"commit\":\"3e247713dfad\",\"publishedAt\":\"2026-12-29T18:55:48.316Z\",\"notes\":\"Edit documents and Word files right in the viewer: click and type, then Submit. Select text and right-click to comment. An Agent's changes are highlighted. Agents read, change and create Word documents, and every model reads attached Word, Excel and PowerPoint files.\",\"size\":460474459,\"files\":2671,\"manifest\":{\"id\":\"2a564972480fa7d33ce68de31417fa0a83fcb00ba4c14d1fc367d7f5f799f608\",\"size\":569779,\"stored\":165205}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.477\",\"commit\":\"7a8678fb30c3\",\"publishedAt\":\"2026-12-29T21:24:34.189Z\",\"notes\":\"Agents can now work in your own Chrome windows: list and read your tabs, open pages, click and fill in forms, on the sites you are signed in to. Set it up once in Agent Settings, Chrome. Chrome shows a bar while an Agent works there, and Cancel on it stops the task. Agents never type passwords or card numbers.\",\"size\":460550594,\"files\":2671,\"manifest\":{\"id\":\"9985049cea000d9b4ea5d7e2cddcccf128e172c37fe1ae413fdc124bee444f1b\",\"size\":569779,\"stored\":165218}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "bQjWBlJ3/e8jh1cZNpiDQXIqod8u8ug4+sCe3QBFqmR0sF6MTg9fI5/yGgwF01yNkeUBbCOkU0k94WgFNXsJDg=="
+      "signature": "S5ozzZISHWBexEGPx3x1fUVGrc8y3n+mU553tbZOIyL2dtoZAdp1KgYXGJfx5KhHt/JPtk88JhbUGoiTeHK/Bg=="
     }
   ]
 }
