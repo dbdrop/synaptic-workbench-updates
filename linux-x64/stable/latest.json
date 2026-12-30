@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.477\",\"commit\":\"\",\"publishedAt\":\"2026-12-29T21:29:07.488Z\",\"notes\":\"Agents can now work in your own Chrome windows: list and read your tabs, open pages, click and fill in forms, on the sites you are signed in to. Set it up once in Agent Settings, Chrome. Chrome shows a bar while an Agent works there, and Cancel on it stops the task. Agents never type passwords or card numbers.\",\"size\":429318533,\"files\":5276,\"manifest\":{\"id\":\"32bd4d41a0e5c9ed85b621e527318b3b66672802107c8f0a3d4876ec3d2a7cee\",\"size\":1093218,\"stored\":179597}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.480\",\"commit\":\"\",\"publishedAt\":\"2026-12-30T03:26:32.746Z\",\"notes\":\"Notices stay in the corner, stay away from the session you are in, and take your answer\",\"size\":429325581,\"files\":5276,\"manifest\":{\"id\":\"fcdcfdc761783bd60b801a90a532759faecd784f670c37c62fe4c3cc3dd1d8e8\",\"size\":1093218,\"stored\":179599}}",
   "signatures": [
     {
       "key": "1d360e5f3b5e8f4d",
-      "signature": "n6KyW0BB+0EvLun3YWutUnbT2jIZzC3cv4r59R4WJXLCQlgp/e66md5D7Cdt1mtzpoNHWkGgttDKBCCK1qX8Bg=="
+      "signature": "bUoRgdzcCrhYK/oW2a95cOIMCeXl5SMBeeLqkDdaWiSM7xvf+R1VsePEkW+VXtjSzPVI6syVp/Dt+IB/8bdhDw=="
     }
   ]
 }
