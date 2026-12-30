@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.479\",\"commit\":\"db3026abe087\",\"publishedAt\":\"2026-12-29T22:23:03.415Z\",\"notes\":\"A click on a Word, Excel, PowerPoint or PDF link in an Agent's answer opens the document in its own program. Right-click any file link to choose between the Workbench and the file's own program. And when you ask \\\"can you…\\\", the Agent does the work instead of only answering.\",\"size\":460554636,\"files\":2671,\"manifest\":{\"id\":\"ad1d40299abd16777c32dbc9999888be098cf829beaf485d5b8f171179311b7c\",\"size\":569779,\"stored\":165205}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.480\",\"commit\":\"bee6d8e0380c+changes\",\"publishedAt\":\"2026-12-30T05:46:39.562Z\",\"notes\":\"No notice for the session you are in, and questions are answered in the notice\",\"size\":460557865,\"files\":2671,\"manifest\":{\"id\":\"7f22a0d2b45b34712b0a74ecce2c95877b605701e9fc58968d4de55a550e7919\",\"size\":569779,\"stored\":165204}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "YXsXcVv5jasQtmII+Rto3LL44SHAsF/yfEeiGGkGP9KT0UvUazqjnxfRpdbokmZGAqLkhcZnbFILWp+TkXMJCw=="
+      "signature": "HEJFgueuecsJAoraPgxrxHZ41XewuFhu5p7eSJcU9+vg1dP2PSbRt67u+T3EtXCkI0f8ceKew9FFMS3sntM+BQ=="
     }
   ]
 }
