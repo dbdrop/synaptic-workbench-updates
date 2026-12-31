@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.480\",\"commit\":\"\",\"publishedAt\":\"2026-12-30T03:26:32.746Z\",\"notes\":\"Notices stay in the corner, stay away from the session you are in, and take your answer\",\"size\":429325581,\"files\":5276,\"manifest\":{\"id\":\"fcdcfdc761783bd60b801a90a532759faecd784f670c37c62fe4c3cc3dd1d8e8\",\"size\":1093218,\"stored\":179599}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.482\",\"commit\":\"\",\"publishedAt\":\"2026-12-31T17:23:53.182Z\",\"notes\":\"One click opens a session of any of your computers, and one click switches between them. Alert icons in the navigation panel clear when you click them or go to their session, on every computer that has this version. Agents can make images with OpenAI on your own API key.\",\"size\":429333344,\"files\":5276,\"manifest\":{\"id\":\"1d8d85bce51391812c245483faaef0b882360d3aef1c498c486f9f70a49333a9\",\"size\":1093218,\"stored\":179605}}",
   "signatures": [
     {
       "key": "1d360e5f3b5e8f4d",
-      "signature": "bUoRgdzcCrhYK/oW2a95cOIMCeXl5SMBeeLqkDdaWiSM7xvf+R1VsePEkW+VXtjSzPVI6syVp/Dt+IB/8bdhDw=="
+      "signature": "6d1xyZpCqGrdzJFjj7NnOC5+4paQvwZkpRRvDcXonWQlwrCIQ2A3gjlpL4rcHnwEU2x12ePqkcyeDxFPZwEHAw=="
     }
   ]
 }
