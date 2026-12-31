@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.481\",\"commit\":\"bee6d8e0380c+changes\",\"publishedAt\":\"2026-12-31T06:10:44.154Z\",\"notes\":\"With an OpenAI API key set, Agents can make images with GPT Image 2.6\",\"size\":460563185,\"files\":2671,\"manifest\":{\"id\":\"48037420ac3ffcf9b816a0c327c20637e9c791b935c6aa8b94b662a2e43d7236\",\"size\":569883,\"stored\":165254}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.482\",\"commit\":\"bee6d8e0380c+changes\",\"publishedAt\":\"2026-12-31T17:17:11.269Z\",\"notes\":\"One click opens a session of any of your computers, and one click switches between them. Alert icons in the navigation panel clear when you click them or go to their session, on every computer that has this version. Going to a session no longer brings up a second notice for it.\",\"size\":460565702,\"files\":2671,\"manifest\":{\"id\":\"875ad102ffec3835ed7e6a0cc3e14a8faae07089c7744ae9e814e592c109ead9\",\"size\":569779,\"stored\":165211}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "5shDruZx2YJNMoFLZJuiOvJb/qE/CRGOWZe5X5+f9Qo2QstAtJS+PmOi51Kz2pKdCiWJkQen6hsFYeNpcVGwDg=="
+      "signature": "0vAuOQd6ipncDjwe9Qm+vXPBEqu0tAhiR6w/CsG/lTiBtgNKVvL/hfBzqRfsOKjcWks0UNTJfXEE6wyWwyKWCw=="
     }
   ]
 }
