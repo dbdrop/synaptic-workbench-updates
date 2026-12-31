@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.480\",\"commit\":\"bee6d8e0380c+changes\",\"publishedAt\":\"2026-12-30T05:46:39.562Z\",\"notes\":\"No notice for the session you are in, and questions are answered in the notice\",\"size\":460557865,\"files\":2671,\"manifest\":{\"id\":\"7f22a0d2b45b34712b0a74ecce2c95877b605701e9fc58968d4de55a550e7919\",\"size\":569779,\"stored\":165204}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.481\",\"commit\":\"bee6d8e0380c+changes\",\"publishedAt\":\"2026-12-31T06:10:44.154Z\",\"notes\":\"With an OpenAI API key set, Agents can make images with GPT Image 2.6\",\"size\":460563185,\"files\":2671,\"manifest\":{\"id\":\"48037420ac3ffcf9b816a0c327c20637e9c791b935c6aa8b94b662a2e43d7236\",\"size\":569883,\"stored\":165254}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "HEJFgueuecsJAoraPgxrxHZ41XewuFhu5p7eSJcU9+vg1dP2PSbRt67u+T3EtXCkI0f8ceKew9FFMS3sntM+BQ=="
+      "signature": "5shDruZx2YJNMoFLZJuiOvJb/qE/CRGOWZe5X5+f9Qo2QstAtJS+PmOi51Kz2pKdCiWJkQen6hsFYeNpcVGwDg=="
     }
   ]
 }
