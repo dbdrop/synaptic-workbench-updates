@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.482\",\"commit\":\"bee6d8e0380c+changes\",\"publishedAt\":\"2026-12-31T17:17:11.269Z\",\"notes\":\"One click opens a session of any of your computers, and one click switches between them. Alert icons in the navigation panel clear when you click them or go to their session, on every computer that has this version. Going to a session no longer brings up a second notice for it.\",\"size\":460565702,\"files\":2671,\"manifest\":{\"id\":\"875ad102ffec3835ed7e6a0cc3e14a8faae07089c7744ae9e814e592c109ead9\",\"size\":569779,\"stored\":165211}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.483\",\"commit\":\"1f0eb709dc00+changes\",\"publishedAt\":\"2026-12-31T23:14:12.598Z\",\"notes\":\"Unfinished work now says what is left instead of \\\"Blocked\\\", and a task that ends by asking you for something shows Needs You with what it asks.\",\"size\":460566211,\"files\":2671,\"manifest\":{\"id\":\"98d01213633c286d82c85f64a5afde9fb933927dc22d8f0adc23402313c2df26\",\"size\":569779,\"stored\":165213}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "0vAuOQd6ipncDjwe9Qm+vXPBEqu0tAhiR6w/CsG/lTiBtgNKVvL/hfBzqRfsOKjcWks0UNTJfXEE6wyWwyKWCw=="
+      "signature": "+2OOEV29q75i9Qoz8z4riPTJKRm8BhvbxydF5JTZ7wKFh3w6KrWPiLwM7Hh5esc5K3XxbpVpDLm5CxgLvpbTDw=="
     }
   ]
 }
