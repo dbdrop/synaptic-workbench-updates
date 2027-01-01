@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.482\",\"commit\":\"\",\"publishedAt\":\"2026-12-31T17:23:53.182Z\",\"notes\":\"One click opens a session of any of your computers, and one click switches between them. Alert icons in the navigation panel clear when you click them or go to their session, on every computer that has this version. Agents can make images with OpenAI on your own API key.\",\"size\":429333344,\"files\":5276,\"manifest\":{\"id\":\"1d8d85bce51391812c245483faaef0b882360d3aef1c498c486f9f70a49333a9\",\"size\":1093218,\"stored\":179605}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"linux-x64\",\"channel\":\"stable\",\"version\":\"0.8.483\",\"commit\":\"\",\"publishedAt\":\"2027-01-01T01:57:34.646Z\",\"notes\":\"Unfinished work now says what is left instead of \\\"Blocked\\\", and a task that ends by asking you for something shows Needs You with what it asks.\",\"size\":429333891,\"files\":5276,\"manifest\":{\"id\":\"f4f93ae8247d5be36fb180596e007e6695ce6b5c69a3842964a0b4cdf016c9f0\",\"size\":1093218,\"stored\":179606}}",
   "signatures": [
     {
       "key": "1d360e5f3b5e8f4d",
-      "signature": "6d1xyZpCqGrdzJFjj7NnOC5+4paQvwZkpRRvDcXonWQlwrCIQ2A3gjlpL4rcHnwEU2x12ePqkcyeDxFPZwEHAw=="
+      "signature": "0OMZSaapm924O37gd+V3yvHo6CZdjsh3AJsttAehzsY1IdPuWJVv69zV2MrE1/G5dHHNLKbvRmBHHL93xzMHBg=="
     }
   ]
 }
