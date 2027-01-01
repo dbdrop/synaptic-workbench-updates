@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.483\",\"commit\":\"1f0eb709dc00+changes\",\"publishedAt\":\"2026-12-31T23:14:12.598Z\",\"notes\":\"Unfinished work now says what is left instead of \\\"Blocked\\\", and a task that ends by asking you for something shows Needs You with what it asks.\",\"size\":460566211,\"files\":2671,\"manifest\":{\"id\":\"98d01213633c286d82c85f64a5afde9fb933927dc22d8f0adc23402313c2df26\",\"size\":569779,\"stored\":165213}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"win32-x64\",\"channel\":\"stable\",\"version\":\"0.8.485\",\"commit\":\"3ca2ae81915a\",\"publishedAt\":\"2027-01-01T23:00:48.169Z\",\"notes\":\"Your phone and tablet show an Agent's answer as soon as it is given, also after you were away from the app. An Agent can see the file you have open in the viewer and mark places on it, and a right click on a model, picture or video lets you comment on that spot.\",\"size\":460595255,\"files\":2671,\"manifest\":{\"id\":\"d251582387b319f929f90fbfea4791fccefa3e91710fe19df68337f544c517dd\",\"size\":569779,\"stored\":165216}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "+2OOEV29q75i9Qoz8z4riPTJKRm8BhvbxydF5JTZ7wKFh3w6KrWPiLwM7Hh5esc5K3XxbpVpDLm5CxgLvpbTDw=="
+      "signature": "bh0DseMwnXSdNl3PErqtbGcZ1toptLE9XzVNED/WKLLO+lhn/NlEAVuy7Ic9TQRBZCbWxmpVZg5bRhw85kUOAw=="
     }
   ]
 }
