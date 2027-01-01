@@ -1,9 +1,9 @@
 {
-  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"android\",\"channel\":\"stable\",\"version\":\"0.8.92\",\"commit\":\"d65dad3d9531\",\"publishedAt\":\"2026-12-27T22:33:43.282Z\",\"notes\":\"Drag the edge of a message to make every message on that side wider or narrower, short ones too.\",\"size\":7332928,\"files\":1,\"manifest\":{\"id\":\"910f4b4a8bb9f7300e8f8b4b95de95111ce1cb7657cbe05265191233e6b3fb02\",\"size\":1262,\"stored\":651},\"android\":{\"package\":\"com.saffire.metrossh\",\"versionCode\":892,\"versionName\":\"0.8.92-alpha\",\"signer\":\"91676ff80751ef9056f1d6cde005ae8260221b46e89951bcf0cf5857e887f56d\",\"sha256\":\"c5a4f0dd86c47fffb282fc4b88133ca0a9c5699b41ab5640636b9d49951bdc47\",\"size\":12453247}}",
+  "release": "{\"schema\":1,\"product\":\"synaptic-workbench\",\"platform\":\"android\",\"channel\":\"stable\",\"version\":\"0.8.93\",\"commit\":\"3ca2ae81915a\",\"publishedAt\":\"2027-01-01T23:00:58.631Z\",\"notes\":\"Answers show as soon as they are given, also after you were away from the app, lost the connection or changed networks.\",\"size\":7382571,\"files\":1,\"manifest\":{\"id\":\"43fff5e27370124cddceab524f19f2a1c7ad9b4c905b3e8a235a1b5c67dbe9d0\",\"size\":1261,\"stored\":646},\"android\":{\"package\":\"com.saffire.metrossh\",\"versionCode\":893,\"versionName\":\"0.8.93-alpha\",\"signer\":\"91676ff80751ef9056f1d6cde005ae8260221b46e89951bcf0cf5857e887f56d\",\"sha256\":\"25ee6d0f755944011ef8719a19c5bd33f4667e6599a470ccc34fd202b5e43979\",\"size\":12504027}}",
   "signatures": [
     {
       "key": "ae3bd232cbec05c4",
-      "signature": "c6A6s5DK+dEmkfvI2q79mmXH4SsFf8y/jiQ0ykeYmyR8cAusj8ppGQZT95Eqi0AIyGLVQfhZ8RLOw5ZtUIP1Cg=="
+      "signature": "epCtrOs5Bb4MTJPvLoI+kQY5thih8rqV718R1NTVtZuXselhV9jQ2DQT4DTQ26Qky+U35Ekc2u2KumdwrSWLCw=="
     }
   ]
 }
